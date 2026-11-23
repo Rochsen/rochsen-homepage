@@ -1,20 +1,47 @@
 <!DOCTYPE html>
-<html lang="">
+<html lang="zh-CN">
   <head>
-    <meta charset="UTF-8">
-    <link rel="icon" href="/favicon.webp">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- 网站icon -->
-    <link rel="shortcut icon" type="image/x-icon" href="/src/favicon.webp" />
-    <!-- 网站主页 -->
-    <link data-react-helmet="true" rel="canonical" href="https://www.rochsen.cn/">
-    <!-- 网站描述 -->
-    <meta data-react-helmet="true" name="description" content="Rochsen个人主页">
-    <!-- 网站Tag -->
-    <meta data-react-helmet="true" name="keywords" content="Rochsen,个人网站,个人主页">
-    <!-- 网站分享描述 -->
-    <meta data-react-helmet="true" name="op:description" content="Rochsen的个人主页">
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.webp" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="canonical" href="https://www.rochsen.cn/" />
+    <meta
+      name="description"
+      content="Rochsen，生信工程师、Python 全栈工程师。个人主页包含技术栈、今年计划和联系方式。"
+    />
+    <meta name="keywords" content="Rochsen,个人主页,生信工程师,Python,Vue" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://www.rochsen.cn/" />
+    <meta property="og:title" content="Rochsenの个人主页" />
+    <meta
+      property="og:description"
+      content="Rochsen，生信工程师、Python 全栈工程师。个人主页包含技术栈、今年计划和联系方式。"
+    />
+    <meta property="og:image" content="https://www.rochsen.cn/avatar.webp" />
     <title>Rochsenの个人主页</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Rochsen",
+        "jobTitle": "生信工程师、Python全栈工程师",
+        "url": "https://www.rochsen.cn/",
+        "image": "https://www.rochsen.cn/avatar.webp",
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "广东省",
+          "addressCountry": "CN"
+        },
+        "sameAs": [
+          "https://blog.rochsen.cn",
+          "https://intro.rochsen.cn",
+          "https://github.com/Rochsen",
+          "https://space.bilibili.com/361524948"
+        ],
+        "knowsAbout": ["Python", "Pandas", "PyTorch", "FastAPI", "Vue", "Docker"]
+      }
+    </script>
   </head>
   <body>
     <div id="app"></div>
