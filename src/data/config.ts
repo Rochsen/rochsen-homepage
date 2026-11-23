@@ -26,7 +26,7 @@ export const ConfigData = {
   mbti: 'ISFP',
   mbti_cn: '探险家型人格',
   // 角色
-  character: ['待业者', '编程爱好者', 'AI入门者'],
+  character: ['生信工程师', 'Python全栈工程师'],
   // 技术栈
   techTack: techTack,
   // 打字机文本
