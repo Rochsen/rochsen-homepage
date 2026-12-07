@@ -7,7 +7,7 @@ import contact from './contact.json'
 import beian from './beiAn.json'
 
 /* 计算年龄 */
-const birthday = '1999-10-11'
+const birthday = '1999-09-03'
 const age = computed(() => computeAge(birthday, '岁'))
 
 // 页面的配置数据
